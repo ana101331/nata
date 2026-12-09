@@ -1,0 +1,7 @@
+{
+  "name": "tugas-qi",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite"
+}
